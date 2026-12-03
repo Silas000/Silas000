@@ -98,9 +98,6 @@ https://silas000.github.io/portifolio/
 </p>
 
 <br>
-
-<h2 align="center">✨ Frase</h2>
-
 <p align="center">
   <i>"Transformando ideias em soluções digitais."</i>
 </p>
