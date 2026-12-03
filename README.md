@@ -2,6 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:00C9FF,100:92FE9D&text=Silas%20Rosário&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40" />
 </p>
 
+<p align="center">
+  <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="450"/>
+</p>
+
 <h1 align="center">👋 Olá, eu sou o Silas Rosário</h1>
 
 <h3 align="center">
@@ -9,7 +13,10 @@
 🚀 Apaixonado por tecnologia, inovação e desenvolvimento de soluções para a web
 </h3>
 
-## 🚀 Sobre Mim
+<br>
+
+<h2 align="center">🚀 Sobre Mim</h2>
+
 Sou desenvolvedor web com foco em criação de aplicações modernas, escaláveis e funcionais.
 
 Atualmente trabalho principalmente com:
@@ -23,37 +30,33 @@ Atualmente trabalho principalmente com:
 
 Sempre buscando aprender novas tecnologias e desenvolver projetos que gerem impacto real.
 
----
+<br>
 
-## 🛠️ Tecnologias
+<h2 align="center">🛠️ Tecnologias</h2>
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,php,python,laravel,mysql,git,github,vscode" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,php,python,laravel,mysql,git,github,vscode" />
+<br>
 
-</div>
-
----
-
-## 📈 Estatísticas Gerais
+<h2 align="center">📈 Estatísticas Gerais</h2>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Silas000&theme=tokyonight" />
 </p>
 
----
+<br>
 
-## 🔥 Sequência de Contribuições
+<h2 align="center">🔥 Sequência de Contribuições</h2>
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Silas000&theme=tokyonight&hide_border=true" />
+</p>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Silas000&theme=tokyonight&hide_border=true"/>
+<br>
 
-</div>
-
----
-
-## 🚀 Projetos em Destaque
+<h2 align="center">🚀 Projetos em Destaque</h2>
 
 ### 🌐 Portfólio Pessoal
 
@@ -63,13 +66,14 @@ Meu portfólio desenvolvido para apresentar minhas habilidades, experiência e p
 https://silas000.github.io/portifolio/
 
 **Tecnologias utilizadas:**
+
 - HTML5
 - CSS3
 - JavaScript
 
----
+<br>
 
-## 📚 Atualmente Estudando
+<h2 align="center">📚 Atualmente Estudando</h2>
 
 ```txt
 ✅ Laravel Avançado
@@ -80,46 +84,23 @@ https://silas000.github.io/portifolio/
 ✅ Docker
 ```
 
----
-
-## 🎯 Objetivos
+<h2 align="center">🎯 Objetivos</h2>
 
 - 🚀 Evoluir como Especialista Laravel
 - 🤝 Contribuir com projetos Open Source
 - 📦 Criar soluções SaaS próprias
-- 🌎 Participar de projetos internacionais
-- 💡 Construir aplicações escaláveis e inovadoras
+- 🌎 Participar de projetos
 
----
+<h2 align="center">👀 Visitantes</h2>
 
-## 📫 Contato
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Silas000&color=blueviolet&style=for-the-badge"/>
+</p>
 
-<div align="center">
+<br>
 
-<a href="mailto:silasr52@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<h2 align="center">✨ Frase</h2>
 
-<a href="https://www.linkedin.com/in/silas.rosario">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 👀 Visitantes
-
-<img src="https://komarev.com/ghpvc/?username=Silas000&color=blueviolet&style=for-the-badge"/>
-
-</div>
-
----
-
-<div align="center">
-
-✨ “Transformando ideias em soluções digitais.”
-
-</div>
+<p align="center">
+  <i>"Transformando ideias em soluções digitais."</i>
+</p>
